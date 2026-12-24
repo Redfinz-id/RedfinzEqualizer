@@ -1374,5 +1374,37 @@
         "#FFD500F9"
       ]
     }
+  },   
+  {
+    "id": 54,
+    "name": "Golden Flame Wave",
+    "style": "CUSTOM_DYNAMIC_FX",
+    "backgroundTop": "#FF000000",
+    "backgroundBottom": "#FF080200",
+    "primaryColor": "#FFFF3D00",
+    "secondaryColor": "#FFFFB300",
+    "accentColor": "#FFFFEE58",
+    "dynamicFx": {
+      "mode": "MOUNTAIN_AREA",
+      "cols": 100,
+      "rows": 24,
+      "mirror": false,
+      "peakHold": false,
+      "peakDecay": 0.36,
+      "glow": true,
+      "barWidthRatio": 0.72,
+      "horizonRatio": 0.72,
+      "sensitivity": 1.25,
+      "palette": [
+        "#FFFF3D00",
+        "#FFFF6D00",
+        "#FFFFB300",
+        "#FFFFEE58",
+        "#FFFFB300",
+        "#FFFF6D00",
+        "#FFFF3D00"
+      ]
+    }
   }
+
 ]
