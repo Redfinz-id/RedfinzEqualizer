@@ -2963,5 +2963,49 @@
       "#FF00E5FF"
     ]
   }
+}, 
+  {
+  "id": 999,
+  "name": "Hyperion Cymatica Mandala Ultra",
+  "style": "CUSTOM_DYNAMIC_FX",
+  "backgroundTop": "#FF01020A",
+  "backgroundBottom": "#FF0C0322",
+  "primaryColor": "#FF00F5FF",
+  "secondaryColor": "#FFB000FF",
+  "accentColor": "#FFFF1FB8",
+  "dynamicFx": {
+    "mode": "CYMATICA_MANDALA",
+    "cols": 500,
+    "rows": 40,
+    "mirror": true,
+    "peakHold": true,
+    "peakDecay": 0.18,
+    "glow": true,
+    "barWidthRatio": 0.88,
+    "horizonRatio": 0.52,
+    "sensitivity": 1.85,
+    "sparkleDensity": 1,
+    "flareIntensity": 1.5,
+    "bloomSpread": 2.5,
+    "chromaticShift": 0.92,
+    "palette": [
+      "#FF00F5FF",
+      "#FF00B8FF",
+      "#FF2979FF",
+      "#FF536DFE",
+      "#FF651FFF",
+      "#FF7C4DFF",
+      "#FFB000FF",
+      "#FFD500F9",
+      "#FFFF00E5",
+      "#FFFF1FB8",
+      "#FFFF1744",
+      "#FFFF3D00",
+      "#FFFF6D00",
+      "#FFFFAB00",
+      "#FFFFEA00",
+      "#FFFFFFFF"
+    ]
+  }
 }
 ]
