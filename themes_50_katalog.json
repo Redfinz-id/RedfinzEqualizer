@@ -1,1435 +1,34 @@
 [
   {
-    "id": 4,
-    "name": "Cyber Neon Bars",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF020512",
-    "backgroundBottom": "#FF07112B",
-    "primaryColor": "#FF00E5FF",
-    "secondaryColor": "#FF3D5AFE",
-    "accentColor": "#FFD500F9",
-    "dynamicFx": {
-      "mode": "BARS",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.56,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FF00E5FF",
-        "#FF3D5AFE",
-        "#FFD500F9"
-      ]
-    }
-  },
-  {
-    "id": 5,
-    "name": "Solar Flame Bars",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF140402",
-    "backgroundBottom": "#FF2B0B04",
-    "primaryColor": "#FFFFEA00",
-    "secondaryColor": "#FFFF9100",
-    "accentColor": "#FFFF1744",
-    "dynamicFx": {
-      "mode": "BARS",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.74,
-      "horizonRatio": 0.58,
-      "sensitivity": 1.1,
-      "palette": [
-        "#FFFFEA00",
-        "#FFFF9100",
-        "#FFFF1744"
-      ]
-    }
-  },
-  {
-    "id": 6,
-    "name": "Mint Glacier Bars",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF021210",
-    "backgroundBottom": "#FF062622",
-    "primaryColor": "#FF00E676",
-    "secondaryColor": "#FF1DE9B6",
-    "accentColor": "#FF00E5FF",
-    "dynamicFx": {
-      "mode": "BARS",
-      "cols": 80,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.7,
-      "horizonRatio": 0.56,
-      "sensitivity": 1.0,
-      "palette": [
-        "#FF00E676",
-        "#FF1DE9B6",
-        "#FF00E5FF"
-      ]
-    }
-  },
-  {
-    "id": 7,
-    "name": "Royal Gold Bars",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF0D0902",
-    "backgroundBottom": "#FF1F1606",
-    "primaryColor": "#FFFFD700",
-    "secondaryColor": "#FFFFAB00",
-    "accentColor": "#FFFFF59D",
-    "dynamicFx": {
-      "mode": "BARS",
-      "cols": 64,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.68,
-      "horizonRatio": 0.6,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FFFFD700",
-        "#FFFFAB00",
-        "#FFFFF59D"
-      ]
-    }
-  },
-  {
-    "id": 8,
-    "name": "Rose Velvet Bars",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF14030D",
-    "backgroundBottom": "#FF2E081D",
-    "primaryColor": "#FFFF80AB",
-    "secondaryColor": "#FFF50057",
-    "accentColor": "#FFAA00FF",
-    "dynamicFx": {
-      "mode": "BARS",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.76,
-      "horizonRatio": 0.56,
-      "sensitivity": 1.08,
-      "palette": [
-        "#FFFF80AB",
-        "#FFF50057",
-        "#FFAA00FF"
-      ]
-    }
-  },
-  {
-    "id": 9,
-    "name": "Arctic Steel Bars",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF070B12",
-    "backgroundBottom": "#FF121C2B",
-    "primaryColor": "#FF90CAF9",
-    "secondaryColor": "#FFE3F2FD",
-    "accentColor": "#FF40C4FF",
-    "dynamicFx": {
-      "mode": "BARS",
-      "cols": 90,
-      "rows": 24,
-      "mirror": false,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": false,
-      "barWidthRatio": 0.65,
-      "horizonRatio": 0.74,
-      "sensitivity": 1.0,
-      "palette": [
-        "#FF90CAF9",
-        "#FFE3F2FD",
-        "#FF40C4FF"
-      ]
-    }
-  },
-  {
-    "id": 10,
-    "name": "Blue Split Curtain",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF000000",
-    "backgroundBottom": "#FF020814",
-    "primaryColor": "#FF004B8D",
-    "secondaryColor": "#FF29D4FF",
-    "accentColor": "#FF004B8D",
-    "dynamicFx": {
-      "mode": "SPLIT_CURTAIN",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.56,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.15,
-      "palette": [
-        "#FF004B8D",
-        "#FF0091EA",
-        "#FF29D4FF",
-        "#FF0091EA",
-        "#FF004B8D"
-      ]
-    }
-  },
-  {
-    "id": 11,
-    "name": "Crimson Curtain",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF080002",
-    "backgroundBottom": "#FF160006",
-    "primaryColor": "#FF7A001F",
-    "secondaryColor": "#FFFF8A80",
-    "accentColor": "#FF7A001F",
-    "dynamicFx": {
-      "mode": "SPLIT_CURTAIN",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.58,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.12,
-      "palette": [
-        "#FF7A001F",
-        "#FFFF1744",
-        "#FFFF8A80",
-        "#FFFF1744",
-        "#FF7A001F"
-      ]
-    }
-  },
-  {
-    "id": 12,
-    "name": "Emerald Curtain",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF000A06",
-    "backgroundBottom": "#FF02180E",
-    "primaryColor": "#FF004D40",
-    "secondaryColor": "#FFB9F6CA",
-    "accentColor": "#FF004D40",
-    "dynamicFx": {
-      "mode": "SPLIT_CURTAIN",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.56,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.12,
-      "palette": [
-        "#FF004D40",
-        "#FF00E676",
-        "#FFB9F6CA",
-        "#FF00E676",
-        "#FF004D40"
-      ]
-    }
-  },
-  {
-    "id": 13,
-    "name": "Violet Curtain",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF06000F",
-    "backgroundBottom": "#FF120029",
-    "primaryColor": "#FF4A148C",
-    "secondaryColor": "#FFEA80FC",
-    "accentColor": "#FF4A148C",
-    "dynamicFx": {
-      "mode": "SPLIT_CURTAIN",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.56,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.12,
-      "palette": [
-        "#FF4A148C",
-        "#FFAA00FF",
-        "#FFEA80FC",
-        "#FFAA00FF",
-        "#FF4A148C"
-      ]
-    }
-  },
-  {
-    "id": 14,
-    "name": "Rainbow Mirror Core",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF03030A",
-    "backgroundBottom": "#FF0C0A1F",
-    "primaryColor": "#FFFF1744",
-    "secondaryColor": "#FF00E676",
-    "accentColor": "#FFD500F9",
-    "dynamicFx": {
-      "mode": "SYMMETRIC_BARS",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FFFF1744",
-        "#FFFFEA00",
-        "#FF00E676",
-        "#FF00B0FF",
-        "#FFD500F9"
-      ]
-    }
-  },
-  {
-    "id": 15,
-    "name": "Toxic Lime Spine",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF050D02",
-    "backgroundBottom": "#FF0E2105",
-    "primaryColor": "#FF76FF03",
-    "secondaryColor": "#FFC6FF00",
-    "accentColor": "#FF00E676",
-    "dynamicFx": {
-      "mode": "SYMMETRIC_BARS",
-      "cols": 84,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.68,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FF76FF03",
-        "#FFC6FF00",
-        "#FF00E676"
-      ]
-    }
-  },
-  {
-    "id": 16,
-    "name": "Sunset Spine",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF12040B",
-    "backgroundBottom": "#FF26091A",
-    "primaryColor": "#FFFF6D00",
-    "secondaryColor": "#FFFF4081",
-    "accentColor": "#FF7C4DFF",
-    "dynamicFx": {
-      "mode": "SYMMETRIC_BARS",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.74,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.1,
-      "palette": [
-        "#FFFF6D00",
-        "#FFFF4081",
-        "#FF7C4DFF"
-      ]
-    }
-  },
-  {
-    "id": 17,
-    "name": "Ice Crystal Spine",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF020B12",
-    "backgroundBottom": "#FF061C2E",
-    "primaryColor": "#FF84FFFF",
-    "secondaryColor": "#FF00E5FF",
-    "accentColor": "#FF2979FF",
-    "dynamicFx": {
-      "mode": "SYMMETRIC_BARS",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.62,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FF84FFFF",
-        "#FF00E5FF",
-        "#FF2979FF"
-      ]
-    }
-  },
-  {
-    "id": 18,
-    "name": "Aqua Halftone Dots",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF040A10",
-    "backgroundBottom": "#FF0A1B2B",
-    "primaryColor": "#FF00B8D4",
-    "secondaryColor": "#FF00E5FF",
-    "accentColor": "#FF84FFFF",
-    "dynamicFx": {
-      "mode": "DOTS",
-      "cols": 80,
-      "rows": 22,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.7,
-      "horizonRatio": 0.58,
-      "sensitivity": 1.08,
-      "palette": [
-        "#FF00B8D4",
-        "#FF00E5FF",
-        "#FF84FFFF"
-      ]
-    }
-  },
-  {
-    "id": 19,
-    "name": "Thermal Fire Dots",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF0F0303",
-    "backgroundBottom": "#FF240707",
-    "primaryColor": "#FF8E24AA",
-    "secondaryColor": "#FFFF6D00",
-    "accentColor": "#FFFF1744",
-    "dynamicFx": {
-      "mode": "DOTS",
-      "cols": 90,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.7,
-      "horizonRatio": 0.56,
-      "sensitivity": 1.1,
-      "palette": [
-        "#FF8E24AA",
-        "#FFFFEA00",
-        "#FFFF6D00",
-        "#FFFF1744"
-      ]
-    }
-  },
-  {
-    "id": 20,
-    "name": "Neon Candy Dots",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF0B0412",
-    "backgroundBottom": "#FF1A0A2B",
-    "primaryColor": "#FFFF4081",
-    "secondaryColor": "#FFE040FB",
-    "accentColor": "#FF00E5FF",
-    "dynamicFx": {
-      "mode": "DOTS",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.7,
-      "horizonRatio": 0.58,
-      "sensitivity": 1.08,
-      "palette": [
-        "#FFFF4081",
-        "#FFE040FB",
-        "#FF00E5FF"
-      ]
-    }
-  },
-  {
-    "id": 21,
-    "name": "Golden Matrix Dots",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF0D0902",
-    "backgroundBottom": "#FF1E1404",
-    "primaryColor": "#FFFF6F00",
-    "secondaryColor": "#FFFFC400",
-    "accentColor": "#FFFFF59D",
-    "dynamicFx": {
-      "mode": "DOTS",
-      "cols": 72,
-      "rows": 20,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.7,
-      "horizonRatio": 0.58,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FFFF6F00",
-        "#FFFFC400",
-        "#FFFFF59D"
-      ]
-    }
-  },
-  {
-    "id": 22,
-    "name": "Classic LED Rack",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF030A04",
-    "backgroundBottom": "#FF071F0A",
-    "primaryColor": "#FF00E676",
-    "secondaryColor": "#FFFFEA00",
-    "accentColor": "#FFFF1744",
-    "dynamicFx": {
-      "mode": "SEGMENTS",
-      "cols": 64,
-      "rows": 24,
-      "mirror": false,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": false,
-      "barWidthRatio": 0.78,
-      "horizonRatio": 0.78,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FF00E676",
-        "#FFFFEA00",
-        "#FFFF1744"
-      ]
-    }
-  },
-  {
-    "id": 23,
-    "name": "Blue Pink Stack",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF070612",
-    "backgroundBottom": "#FF14102B",
-    "primaryColor": "#FF0288D1",
-    "secondaryColor": "#FF8E63CE",
-    "accentColor": "#FFD81B78",
-    "dynamicFx": {
-      "mode": "SEGMENTS",
-      "cols": 72,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": false,
-      "barWidthRatio": 0.8,
-      "horizonRatio": 0.58,
-      "sensitivity": 1.08,
-      "palette": [
-        "#FF0288D1",
-        "#FF00E5FF",
-        "#FF8E63CE",
-        "#FFD81B78"
-      ]
-    }
-  },
-  {
-    "id": 24,
-    "name": "Amber Studio VU",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF120902",
-    "backgroundBottom": "#FF261404",
-    "primaryColor": "#FFFF6D00",
-    "secondaryColor": "#FFFFAB40",
-    "accentColor": "#FFFFE57F",
-    "dynamicFx": {
-      "mode": "SEGMENTS",
-      "cols": 56,
-      "rows": 22,
-      "mirror": false,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": false,
-      "barWidthRatio": 0.8,
-      "horizonRatio": 0.76,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FFFF6D00",
-        "#FFFFAB40",
-        "#FFFFE57F"
-      ]
-    }
-  },
-  {
-    "id": 25,
-    "name": "Prism Block Wall",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF04040C",
-    "backgroundBottom": "#FF0D0D24",
-    "primaryColor": "#FFFF1744",
-    "secondaryColor": "#FF00E676",
-    "accentColor": "#FFD500F9",
-    "dynamicFx": {
-      "mode": "SEGMENTS",
-      "cols": 80,
-      "rows": 22,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": false,
-      "barWidthRatio": 0.78,
-      "horizonRatio": 0.56,
-      "sensitivity": 1.08,
-      "palette": [
-        "#FFFF1744",
-        "#FFFF9100",
-        "#FF00E676",
-        "#FF00B0FF",
-        "#FFD500F9"
-      ]
-    }
-  },
-  {
-    "id": 26,
-    "name": "Violet Laser Grid",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF04020F",
-    "backgroundBottom": "#FF0D0626",
-    "primaryColor": "#FF7C4DFF",
-    "secondaryColor": "#FFD500F9",
-    "accentColor": "#FF00E5FF",
-    "dynamicFx": {
-      "mode": "LASER",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.5,
-      "horizonRatio": 0.58,
-      "sensitivity": 1.15,
-      "palette": [
-        "#FF7C4DFF",
-        "#FFD500F9",
-        "#FF00E5FF"
-      ]
-    }
-  },
-  {
-    "id": 27,
-    "name": "Ruby Laser Strings",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF120206",
-    "backgroundBottom": "#FF29040E",
-    "primaryColor": "#FFFF1744",
-    "secondaryColor": "#FFFF5252",
-    "accentColor": "#FFFFAB91",
-    "dynamicFx": {
-      "mode": "LASER",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.5,
-      "horizonRatio": 0.58,
-      "sensitivity": 1.15,
-      "palette": [
-        "#FFFF1744",
-        "#FFFF5252",
-        "#FFFFAB91"
-      ]
-    }
-  },
-  {
-    "id": 28,
-    "name": "Emerald Laser Veil",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF021008",
-    "backgroundBottom": "#FF052613",
-    "primaryColor": "#FF00C853",
-    "secondaryColor": "#FF00E676",
-    "accentColor": "#FFB9F6CA",
-    "dynamicFx": {
-      "mode": "LASER",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.5,
-      "horizonRatio": 0.58,
-      "sensitivity": 1.15,
-      "palette": [
-        "#FF00C853",
-        "#FF00E676",
-        "#FFB9F6CA"
-      ]
-    }
-  },
-  {
-    "id": 29,
-    "name": "Hyper Gold Lasers",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF0E0A02",
-    "backgroundBottom": "#FF241A04",
-    "primaryColor": "#FFFFAB00",
-    "secondaryColor": "#FFFFD740",
-    "accentColor": "#FFFFFFFF",
-    "dynamicFx": {
-      "mode": "LASER",
-      "cols": 96,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.5,
-      "horizonRatio": 0.58,
-      "sensitivity": 1.12,
-      "palette": [
-        "#FFFFAB00",
-        "#FFFFD740",
-        "#FFFFFFFF"
-      ]
-    }
-  },
-  {
-    "id": 30,
-    "name": "Ocean Silk Wave",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF020B17",
-    "backgroundBottom": "#FF061E3B",
-    "primaryColor": "#FF00B0FF",
-    "secondaryColor": "#FF18FFFF",
-    "accentColor": "#FFB388FF",
-    "dynamicFx": {
-      "mode": "WAVE",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.52,
-      "sensitivity": 1.1,
-      "palette": [
-        "#FF00B0FF",
-        "#FF18FFFF",
-        "#FFB388FF"
-      ]
-    }
-  },
-  {
-    "id": 31,
-    "name": "Neon Sakura Wave",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF120410",
-    "backgroundBottom": "#FF290924",
-    "primaryColor": "#FFFF80AB",
+    "id": 1,
+    "name": "Neon Mirror Bars",
+    "style": "NEON_MIRROR_BARS",
+    "backgroundTop": "#FF020412",
+    "backgroundBottom": "#FF05081E",
+    "primaryColor": "#FF6B5BFF",
     "secondaryColor": "#FFFF1FB8",
-    "accentColor": "#FF7C4DFF",
-    "dynamicFx": {
-      "mode": "WAVE",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.52,
-      "sensitivity": 1.1,
-      "palette": [
-        "#FFFF80AB",
-        "#FFFF1FB8",
-        "#FF7C4DFF"
-      ]
-    }
+    "accentColor": "#FFFF9E44"
   },
   {
-    "id": 32,
-    "name": "Solar Ribbon Wave",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF140802",
-    "backgroundBottom": "#FF2B1204",
-    "primaryColor": "#FFFFEA00",
-    "secondaryColor": "#FFFF9100",
-    "accentColor": "#FFFF3D00",
-    "dynamicFx": {
-      "mode": "WAVE",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.52,
-      "sensitivity": 1.1,
-      "palette": [
-        "#FFFFEA00",
-        "#FFFF9100",
-        "#FFFF3D00"
-      ]
-    }
+    "id": 2,
+    "name": "Magenta Dot Glow",
+    "style": "MAGENTA_DOT_MATRIX_GLOW",
+    "backgroundTop": "#FF03050C",
+    "backgroundBottom": "#FF060B16",
+    "primaryColor": "#FFE01AFF",
+    "secondaryColor": "#FF4F5BFF",
+    "accentColor": "#FFFF88E8"
   },
   {
-    "id": 33,
-    "name": "Twin Helix Cyan",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF020A12",
-    "backgroundBottom": "#FF062138",
-    "primaryColor": "#FF00E5FF",
-    "secondaryColor": "#FF40C4FF",
-    "accentColor": "#FFD500F9",
-    "dynamicFx": {
-      "mode": "DOUBLE_WAVE",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FF00E5FF",
-        "#FF40C4FF",
-        "#FFD500F9"
-      ]
-    }
+    "id": 3,
+    "name": "Spectrum Shelf",
+    "style": "SPECTRUM_SHELF_REFLECTION",
+    "backgroundTop": "#FF01010E",
+    "backgroundBottom": "#FF020414",
+    "primaryColor": "#FF09AEE8",
+    "secondaryColor": "#FFEBD118",
+    "accentColor": "#FFC81878"
   },
-  {
-    "id": 34,
-    "name": "Magma Twin Wave",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF120402",
-    "backgroundBottom": "#FF290904",
-    "primaryColor": "#FFFF3D00",
-    "secondaryColor": "#FFFF9100",
-    "accentColor": "#FFFFEA00",
-    "dynamicFx": {
-      "mode": "DOUBLE_WAVE",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.08,
-      "palette": [
-        "#FFFF3D00",
-        "#FFFF9100",
-        "#FFFFEA00"
-      ]
-    }
-  },
-  {
-    "id": 35,
-    "name": "Aurora Twin Wave",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF03100E",
-    "backgroundBottom": "#FF082621",
-    "primaryColor": "#FF00E676",
-    "secondaryColor": "#FF1DE9B6",
-    "accentColor": "#FF7C4DFF",
-    "dynamicFx": {
-      "mode": "DOUBLE_WAVE",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FF00E676",
-        "#FF1DE9B6",
-        "#FF7C4DFF"
-      ]
-    }
-  },
-  {
-    "id": 36,
-    "name": "Radial Plasma 100",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF020410",
-    "backgroundBottom": "#FF090420",
-    "primaryColor": "#FF00E5FF",
-    "secondaryColor": "#FFB400FF",
-    "accentColor": "#FFFFB300",
-    "dynamicFx": {
-      "mode": "RADIAL",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.15,
-      "palette": [
-        "#FF00E5FF",
-        "#FF4F5BFF",
-        "#FFB400FF",
-        "#FFFF2E97",
-        "#FFFFB300"
-      ]
-    }
-  },
-  {
-    "id": 37,
-    "name": "Emerald Reactor",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF02100B",
-    "backgroundBottom": "#FF05261A",
-    "primaryColor": "#FF00E676",
-    "secondaryColor": "#FF64FFDA",
-    "accentColor": "#FFFFEA00",
-    "dynamicFx": {
-      "mode": "RADIAL",
-      "cols": 96,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.12,
-      "palette": [
-        "#FF00E676",
-        "#FF00BFA5",
-        "#FF64FFDA",
-        "#FFFFEA00"
-      ]
-    }
-  },
-  {
-    "id": 38,
-    "name": "Solar Nova Ring",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF140502",
-    "backgroundBottom": "#FF2E0C04",
-    "primaryColor": "#FFFFEA00",
-    "secondaryColor": "#FFFF1744",
-    "accentColor": "#FFD500F9",
-    "dynamicFx": {
-      "mode": "RADIAL",
-      "cols": 100,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.15,
-      "palette": [
-        "#FFFFEA00",
-        "#FFFF6D00",
-        "#FFFF1744",
-        "#FFD500F9"
-      ]
-    }
-  },
-  {
-    "id": 39,
-    "name": "Aurora Ridge",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF040B14",
-    "backgroundBottom": "#FF0C1E33",
-    "primaryColor": "#FFD8FF00",
-    "secondaryColor": "#FF26C6DA",
-    "accentColor": "#FFC218A0",
-    "dynamicFx": {
-      "mode": "MOUNTAIN_AREA",
-      "cols": 100,
-      "rows": 24,
-      "mirror": false,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": false,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.74,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FFD8FF00",
-        "#FF26C6DA",
-        "#FFC218A0"
-      ]
-    }
-  },
-  {
-    "id": 40,
-    "name": "Vaporwave Dunes",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF140420",
-    "backgroundBottom": "#FF2E0A47",
-    "primaryColor": "#FFFF007F",
-    "secondaryColor": "#FFFF9100",
-    "accentColor": "#FF00E5FF",
-    "dynamicFx": {
-      "mode": "MOUNTAIN_AREA",
-      "cols": 100,
-      "rows": 24,
-      "mirror": false,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": false,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.74,
-      "sensitivity": 1.08,
-      "palette": [
-        "#FFFF007F",
-        "#FFFF9100",
-        "#FF00E5FF"
-      ]
-    }
-  },
-  {
-    "id": 41,
-    "name": "Deep Forest Peaks",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF020D08",
-    "backgroundBottom": "#FF072617",
-    "primaryColor": "#FF69F0AE",
-    "secondaryColor": "#FF00E676",
-    "accentColor": "#FF00897B",
-    "dynamicFx": {
-      "mode": "MOUNTAIN_AREA",
-      "cols": 100,
-      "rows": 24,
-      "mirror": false,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": false,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.74,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FF69F0AE",
-        "#FF00E676",
-        "#FF00897B"
-      ]
-    }
-  },
-  {
-    "id": 42,
-    "name": "Rainbow Chevrons",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF0A0A0F",
-    "backgroundBottom": "#FF181824",
-    "primaryColor": "#FFFF3D00",
-    "secondaryColor": "#FF00E676",
-    "accentColor": "#FFD500F9",
-    "dynamicFx": {
-      "mode": "CHEVRON",
-      "cols": 24,
-      "rows": 16,
-      "mirror": false,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": false,
-      "barWidthRatio": 0.76,
-      "horizonRatio": 0.78,
-      "sensitivity": 1.08,
-      "palette": [
-        "#FFFF3D00",
-        "#FFFFEA00",
-        "#FF00E676",
-        "#FF00B0FF",
-        "#FFD500F9"
-      ]
-    }
-  },
-  {
-    "id": 43,
-    "name": "Cyber Blue Chevrons",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF020812",
-    "backgroundBottom": "#FF071B36",
-    "primaryColor": "#FF00B0FF",
-    "secondaryColor": "#FF00E5FF",
-    "accentColor": "#FF84FFFF",
-    "dynamicFx": {
-      "mode": "CHEVRON",
-      "cols": 20,
-      "rows": 16,
-      "mirror": false,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": false,
-      "barWidthRatio": 0.76,
-      "horizonRatio": 0.78,
-      "sensitivity": 1.08,
-      "palette": [
-        "#FF00B0FF",
-        "#FF00E5FF",
-        "#FF84FFFF"
-      ]
-    }
-  },
-  {
-    "id": 44,
-    "name": "Digital Matrix Green",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF010A02",
-    "backgroundBottom": "#FF032107",
-    "primaryColor": "#FF008F11",
-    "secondaryColor": "#FF00FF41",
-    "accentColor": "#FFCCFFCC",
-    "dynamicFx": {
-      "mode": "MATRIX_RAIN",
-      "cols": 56,
-      "rows": 24,
-      "mirror": false,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": false,
-      "barWidthRatio": 0.68,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FF008F11",
-        "#FF00FF41",
-        "#FFCCFFCC"
-      ]
-    }
-  },
-  {
-    "id": 45,
-    "name": "Synthwave Rain",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF0D0214",
-    "backgroundBottom": "#FF210533",
-    "primaryColor": "#FF7C4DFF",
-    "secondaryColor": "#FFFF007F",
-    "accentColor": "#FF00E5FF",
-    "dynamicFx": {
-      "mode": "MATRIX_RAIN",
-      "cols": 56,
-      "rows": 24,
-      "mirror": false,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": false,
-      "barWidthRatio": 0.68,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.08,
-      "palette": [
-        "#FF7C4DFF",
-        "#FFFF007F",
-        "#FF00E5FF"
-      ]
-    }
-  },
-  {
-    "id": 46,
-    "name": "Bio DNA Emerald",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF020E0D",
-    "backgroundBottom": "#FF062622",
-    "primaryColor": "#FF00E676",
-    "secondaryColor": "#FF00E5FF",
-    "accentColor": "#FF64FFDA",
-    "dynamicFx": {
-      "mode": "DNA_HELIX",
-      "cols": 48,
-      "rows": 20,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FF00E676",
-        "#FF00E5FF",
-        "#FF64FFDA"
-      ]
-    }
-  },
-  {
-    "id": 47,
-    "name": "Cosmic DNA Violet",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF090214",
-    "backgroundBottom": "#FF1A0538",
-    "primaryColor": "#FFE040FB",
-    "secondaryColor": "#FF00E5FF",
-    "accentColor": "#FFFF4081",
-    "dynamicFx": {
-      "mode": "DNA_HELIX",
-      "cols": 48,
-      "rows": 20,
-      "mirror": true,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.05,
-      "palette": [
-        "#FFE040FB",
-        "#FF00E5FF",
-        "#FFFF4081"
-      ]
-    }
-  },
-  {
-    "id": 48,
-    "name": "Sonar Ripple Pond",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF020F12",
-    "backgroundBottom": "#FF062C33",
-    "primaryColor": "#FF1DE9B6",
-    "secondaryColor": "#FF00E5FF",
-    "accentColor": "#FFA7FFEB",
-    "dynamicFx": {
-      "mode": "RIPPLE_RINGS",
-      "cols": 100,
-      "rows": 24,
-      "mirror": false,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.08,
-      "palette": [
-        "#FF1DE9B6",
-        "#FF00E5FF",
-        "#FFA7FFEB"
-      ]
-    }
-  },
-  {
-    "id": 49,
-    "name": "Magenta Echo Rings",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF120312",
-    "backgroundBottom": "#FF2B072B",
-    "primaryColor": "#FFFF4081",
-    "secondaryColor": "#FFD500F9",
-    "accentColor": "#FF7C4DFF",
-    "dynamicFx": {
-      "mode": "RIPPLE_RINGS",
-      "cols": 100,
-      "rows": 24,
-      "mirror": false,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.08,
-      "palette": [
-        "#FFFF4081",
-        "#FFD500F9",
-        "#FF7C4DFF"
-      ]
-    }
-  },
-  {
-    "id": 50,
-    "name": "Galaxy Fireworks",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF050312",
-    "backgroundBottom": "#FF140A33",
-    "primaryColor": "#FFFFEA00",
-    "secondaryColor": "#FF00E5FF",
-    "accentColor": "#FF7C4DFF",
-    "dynamicFx": {
-      "mode": "FIREWORKS",
-      "cols": 100,
-      "rows": 24,
-      "mirror": false,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.15,
-      "palette": [
-        "#FFFFEA00",
-        "#FFFF4081",
-        "#FF00E5FF",
-        "#FF7C4DFF"
-      ]
-    }
-  },
-  {
-    "id": 51,
-    "name": "Chroma ECG Pulse",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF03030D",
-    "backgroundBottom": "#FF0B0B24",
-    "primaryColor": "#FFFF1744",
-    "secondaryColor": "#FF00E676",
-    "accentColor": "#FFE040FB",
-    "dynamicFx": {
-      "mode": "ECG_PULSE",
-      "cols": 96,
-      "rows": 24,
-      "mirror": false,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.15,
-      "palette": [
-        "#FFFF1744",
-        "#FFFFEA00",
-        "#FF00E676",
-        "#FF00B0FF",
-        "#FFE040FB"
-      ]
-    }
-  },
-  {
-    "id": 52,
-    "name": "Amber Honeycomb",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF100802",
-    "backgroundBottom": "#FF291504",
-    "primaryColor": "#FFFF6D00",
-    "secondaryColor": "#FFFFAB00",
-    "accentColor": "#FFFFE57F",
-    "dynamicFx": {
-      "mode": "HEX_GRID",
-      "cols": 98,
-      "rows": 20,
-      "mirror": false,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.08,
-      "palette": [
-        "#FFFF6D00",
-        "#FFFFAB00",
-        "#FFFFE57F"
-      ]
-    }
-  },
-  {
-    "id": 53,
-    "name": "Prismatic Sunburst",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF090212",
-    "backgroundBottom": "#FF1D0733",
-    "primaryColor": "#FFFF1744",
-    "secondaryColor": "#FF00E676",
-    "accentColor": "#FFD500F9",
-    "dynamicFx": {
-      "mode": "SUNBURST",
-      "cols": 64,
-      "rows": 24,
-      "mirror": false,
-      "peakHold": false,
-      "peakDecay": 0.34,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.5,
-      "sensitivity": 1.1,
-      "palette": [
-        "#FFFF1744",
-        "#FFFF9100",
-        "#FFFFEA00",
-        "#FF00E676",
-        "#FF00B0FF",
-        "#FFD500F9"
-      ]
-    }
-  },   
-  {
-    "id": 54,
-    "name": "Golden Flame Wave",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF000000",
-    "backgroundBottom": "#FF080200",
-    "primaryColor": "#FFFF3D00",
-    "secondaryColor": "#FFFFB300",
-    "accentColor": "#FFFFEE58",
-    "dynamicFx": {
-      "mode": "MOUNTAIN_AREA",
-      "cols": 100,
-      "rows": 24,
-      "mirror": false,
-      "peakHold": false,
-      "peakDecay": 0.36,
-      "glow": true,
-      "barWidthRatio": 0.72,
-      "horizonRatio": 0.72,
-      "sensitivity": 1.25,
-      "palette": [
-        "#FFFF3D00",
-        "#FFFF6D00",
-        "#FFFFB300",
-        "#FFFFEE58",
-        "#FFFFB300",
-        "#FFFF6D00",
-        "#FFFF3D00"
-      ]
-    }
-  },   
-  {
-    "id": 54,
-    "name": "HD Symmetric Glow",
-    "style": "CUSTOM_DYNAMIC_FX",
-    "backgroundTop": "#FF020316",
-    "backgroundBottom": "#FF05041C",
-    "primaryColor": "#FFFFEA00",
-    "secondaryColor": "#FFFF1AE6",
-    "accentColor": "#FF00E5FF",
-    "dynamicFx": {
-      "mode": "HD_SYMMETRIC_GLOW",
-      "cols": 500,
-      "rows": 24,
-      "mirror": true,
-      "peakHold": true,
-      "peakDecay": 0.30,
-      "glow": true,
-      "barWidthRatio": 0.58,
-      "horizonRatio": 0.50,
-      "sensitivity": 1.20,
-      "palette": ["#FFFFB300", "#FFFFEA00", "#FFFF6D00", "#FFFF2A6D", "#FFFF1AE6", "#FF9C42FF", "#FF29B6F6", "#FF00E5FF"]
-    }
-  }, 
-  [
   {
     "id": 4,
     "name": "Cyber Neon Bars",
@@ -4119,8 +2718,213 @@
         "#FFFFD54F"
       ]
     }
+  },
+  {
+    "id": 95,
+    "name": "HD Aurora Diamond Glow",
+    "style": "CUSTOM_DYNAMIC_FX",
+    "backgroundTop": "#FF01040F",
+    "backgroundBottom": "#FF051326",
+    "primaryColor": "#FF00F5FF",
+    "secondaryColor": "#FF69F0AE",
+    "accentColor": "#FFE040FB",
+    "dynamicFx": {
+      "mode": "HD_SYMMETRIC_GLOW",
+      "cols": 500,
+      "rows": 32,
+      "mirror": true,
+      "peakHold": true,
+      "peakDecay": 0.26,
+      "glow": true,
+      "barWidthRatio": 0.54,
+      "horizonRatio": 0.5,
+      "sensitivity": 1.18,
+      "palette": [
+        "#FF00F5FF",
+        "#FF18FFFF",
+        "#FF69F0AE",
+        "#FFE040FB"
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "name": "HD Golden Starlight",
+    "style": "CUSTOM_DYNAMIC_FX",
+    "backgroundTop": "#FF060309",
+    "backgroundBottom": "#FF180C1E",
+    "primaryColor": "#FFFFF59D",
+    "secondaryColor": "#FFFFD54F",
+    "accentColor": "#FFFF6E40",
+    "dynamicFx": {
+      "mode": "HD_SYMMETRIC_GLOW",
+      "cols": 420,
+      "rows": 28,
+      "mirror": true,
+      "peakHold": true,
+      "peakDecay": 0.24,
+      "glow": true,
+      "barWidthRatio": 0.58,
+      "horizonRatio": 0.5,
+      "sensitivity": 1.15,
+      "palette": [
+        "#FFFFFDE7",
+        "#FFFFD54F",
+        "#FFFFB300",
+        "#FFFF6E40"
+      ]
+    }
+  },
+  {
+    "id": 97,
+    "name": "HD Prism Sunburst Nova",
+    "style": "CUSTOM_DYNAMIC_FX",
+    "backgroundTop": "#FF03020D",
+    "backgroundBottom": "#FF110726",
+    "primaryColor": "#FF00E5FF",
+    "secondaryColor": "#FFFF4081",
+    "accentColor": "#FFFFEA00",
+    "dynamicFx": {
+      "mode": "SUNBURST",
+      "cols": 240,
+      "rows": 28,
+      "mirror": true,
+      "peakHold": true,
+      "peakDecay": 0.28,
+      "glow": true,
+      "barWidthRatio": 0.6,
+      "horizonRatio": 0.5,
+      "sensitivity": 1.12,
+      "palette": [
+        "#FFFFEA00",
+        "#FFFF4081",
+        "#FF7C4DFF",
+        "#FF00E5FF"
+      ]
+    }
+  },
+  {
+    "id": 98,
+    "name": "HD Crystal Ripple Halo",
+    "style": "CUSTOM_DYNAMIC_FX",
+    "backgroundTop": "#FF020712",
+    "backgroundBottom": "#FF081A33",
+    "primaryColor": "#FF84FFFF",
+    "secondaryColor": "#FF40C4FF",
+    "accentColor": "#FFB388FF",
+    "dynamicFx": {
+      "mode": "RIPPLE_RINGS",
+      "cols": 320,
+      "rows": 24,
+      "mirror": true,
+      "peakHold": true,
+      "peakDecay": 0.25,
+      "glow": true,
+      "barWidthRatio": 0.56,
+      "horizonRatio": 0.5,
+      "sensitivity": 1.14,
+      "palette": [
+        "#FFFFFFFF",
+        "#FF84FFFF",
+        "#FF40C4FF",
+        "#FFB388FF"
+      ]
+    }
+  },
+  {
+    "id": 99,
+    "name": "HD Neon Silk Wave",
+    "style": "CUSTOM_DYNAMIC_FX",
+    "backgroundTop": "#FF04020F",
+    "backgroundBottom": "#FF16082E",
+    "primaryColor": "#FF18FFFF",
+    "secondaryColor": "#FFE040FB",
+    "accentColor": "#FFFF80AB",
+    "dynamicFx": {
+      "mode": "DOUBLE_WAVE",
+      "cols": 480,
+      "rows": 30,
+      "mirror": true,
+      "peakHold": true,
+      "peakDecay": 0.28,
+      "glow": true,
+      "barWidthRatio": 0.62,
+      "horizonRatio": 0.5,
+      "sensitivity": 1.16,
+      "palette": [
+        "#FF18FFFF",
+        "#FF7C4DFF",
+        "#FFE040FB",
+        "#FFFF80AB"
+      ]
+    }
+  },
+  {
+    "id": 100,
+    "name": "Cyan Laser Bars 100",
+    "style": "CUSTOM_DYNAMIC_FX",
+    "backgroundTop": "#FF000000",
+    "backgroundBottom": "#FF02070D",
+    "primaryColor": "#FF00A8FF",
+    "secondaryColor": "#FF0070C0",
+    "accentColor": "#FF29D4FF",
+    "dynamicFx": {
+      "mode": "LASER",
+      "cols": 100,
+      "rows": 24,
+      "mirror": true,
+      "peakHold": false,
+      "peakDecay": 0.32,
+      "glow": true,
+      "barWidthRatio": 0.52,
+      "horizonRatio": 0.52,
+      "sensitivity": 1.15,
+      "palette": [
+        "#FF005596",
+        "#FF0091EA",
+        "#FF29D4FF",
+        "#FF0091EA",
+        "#FF005596"
+      ]
+    }
+  },
+  {
+    "id": 101,
+    "name": "Blue Split Curtain 100",
+    "style": "CUSTOM_DYNAMIC_FX",
+    "backgroundTop": "#FF000000",
+    "backgroundBottom": "#FF000000",
+    "primaryColor": "#FF0091EA",
+    "secondaryColor": "#FF005596",
+    "accentColor": "#FF29D4FF",
+    "dynamicFx": {
+      "mode": "SPLIT_CURTAIN",
+      "cols": 100,
+      "rows": 24,
+      "mirror": true,
+      "peakHold": false,
+      "peakDecay": 0.3,
+      "glow": true,
+      "barWidthRatio": 0.56,
+      "horizonRatio": 0.5,
+      "sensitivity": 1.15,
+      "palette": [
+        "#FF004B8D",
+        "#FF0091EA",
+        "#FF29D4FF",
+        "#FF0091EA",
+        "#FF004B8D"
+      ]
+    }
+  },
+  {
+    "id": 102,
+    "name": "Cyber Emerald Shelf",
+    "style": "SPECTRUM_SHELF_REFLECTION",
+    "backgroundTop": "#FF02100E",
+    "backgroundBottom": "#FF041F1A",
+    "primaryColor": "#FF00E676",
+    "secondaryColor": "#FF00E5FF",
+    "accentColor": "#FFFFD600"
   }
-]
-
-
 ]
