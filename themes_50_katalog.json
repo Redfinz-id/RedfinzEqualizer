@@ -2926,5 +2926,42 @@
     "primaryColor": "#FF00E676",
     "secondaryColor": "#FF00E5FF",
     "accentColor": "#FFFFD600"
+  }, 
+  {
+  "id": 103,
+  "name": "Neon Skyline Matrix",
+  "style": "CUSTOM_DYNAMIC_FX",
+  "backgroundTop": "#FF070A16",
+  "backgroundBottom": "#FF0A0D1D",
+  "primaryColor": "#FFFFE600",
+  "secondaryColor": "#FFFF2B88",
+  "accentColor": "#FF00E5FF",
+  "dynamicFx": {
+    "mode": "NEON_SKYLINE_MATRIX",
+    "cols": 56,
+    "rows": 28,
+    "mirror": true,
+    "peakHold": true,
+    "peakDecay": 0.24,
+    "glow": true,
+    "barWidthRatio": 0.84,
+    "horizonRatio": 0.6,
+    "sensitivity": 1.18,
+    "sparkleDensity": 0.95,
+    "flareIntensity": 1.15,
+    "bloomSpread": 1.65,
+    "chromaticShift": 0.2,
+    "palette": [
+      "#FFA040FF",
+      "#FFFF6A00",
+      "#FFFF2E55",
+      "#FFFFB800",
+      "#FFFFF033",
+      "#FFFF1A75",
+      "#FFB388FF",
+      "#FF1E88E5",
+      "#FF00E5FF"
+    ]
   }
+}
 ]
