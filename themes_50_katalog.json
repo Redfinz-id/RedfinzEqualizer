@@ -1405,6 +1405,30 @@
         "#FFFF3D00"
       ]
     }
+  },   
+  {
+    "id": 54,
+    "name": "HD Symmetric Glow",
+    "style": "CUSTOM_DYNAMIC_FX",
+    "backgroundTop": "#FF020316",
+    "backgroundBottom": "#FF05041C",
+    "primaryColor": "#FFFFEA00",
+    "secondaryColor": "#FFFF1AE6",
+    "accentColor": "#FF00E5FF",
+    "dynamicFx": {
+      "mode": "HD_SYMMETRIC_GLOW",
+      "cols": 500,
+      "rows": 24,
+      "mirror": true,
+      "peakHold": true,
+      "peakDecay": 0.30,
+      "glow": true,
+      "barWidthRatio": 0.58,
+      "horizonRatio": 0.50,
+      "sensitivity": 1.20,
+      "palette": ["#FFFFB300", "#FFFFEA00", "#FFFF6D00", "#FFFF2A6D", "#FFFF1AE6", "#FF9C42FF", "#FF29B6F6", "#FF00E5FF"]
+    }
   }
+
 
 ]
