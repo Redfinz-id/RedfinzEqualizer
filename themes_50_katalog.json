@@ -2975,7 +2975,7 @@
   "accentColor": "#FFFF1FB8",
   "dynamicFx": {
     "mode": "CYMATICA_MANDALA",
-    "cols": 500,
+    "cols": 240,
     "rows": 40,
     "mirror": true,
     "peakHold": true,
